@@ -1,0 +1,34 @@
+.emprestimos-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 6px;
+}
+.tabela-emprestimos {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(11, 61, 145, 0.04);
+}
+.tabela-emprestimos thead {
+  background: linear-gradient(90deg, var(--blue-700), var(--blue-500));
+  color: #fff;
+}
+.tabela-emprestimos th,
+.tabela-emprestimos td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(11, 61, 145, 0.04);
+}
+.tabela-emprestimos tbody tr:nth-child(even) {
+  background: #fbfdff;
+}
+.tabela-emprestimos button {
+  margin-right: 6px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 0;
+  background: var(--blue-700);
+  color: #fff;
+  cursor: pointer;
+}

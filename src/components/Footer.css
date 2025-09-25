@@ -1,0 +1,12 @@
+.site-footer {
+  background: transparent;
+  padding: 18px 10px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 28px;
+}
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}

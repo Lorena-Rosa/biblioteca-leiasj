@@ -1,0 +1,8 @@
+.detalhes-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 12px;
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(11, 61, 145, 0.04);
+}

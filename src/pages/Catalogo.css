@@ -1,0 +1,92 @@
+.catalogo-page {
+  padding: 6px 0;
+}
+.catalog-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 20px;
+  background: var(--card);
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(11, 61, 145, 0.05);
+}
+.catalog-controls input,
+.catalog-controls select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(11, 61, 145, 0.15);
+  flex: 1;
+}
+.catalog-controls button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 0;
+  background: linear-gradient(90deg, var(--blue-700), var(--blue-500));
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.catalog-controls button:hover {
+  opacity: 0.9;
+}
+
+.livros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+.livro-card {
+  background: var(--card);
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(11, 61, 145, 0.05);
+}
+.livro-card img {
+  width: 110px;
+  height: auto;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+.livro-placeholder {
+  width: 110px;
+  height: 150px;
+  background: #eee;
+  margin: 0 auto 8px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+}
+.qtd {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--blue-900);
+  margin-top: 4px;
+}
+.card-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+.card-actions button {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 0;
+  background: linear-gradient(90deg, var(--blue-700), var(--blue-500));
+  color: white;
+  cursor: pointer;
+}
+.card-actions button:nth-child(2) {
+  background: transparent;
+  border: 1px solid rgba(11, 61, 145, 0.08);
+  color: var(--blue-900);
+}
+.card-actions button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

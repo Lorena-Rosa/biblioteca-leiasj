@@ -1,0 +1,38 @@
+:root {
+  --blue-900: #0b3d91;
+  --blue-700: #1e5fb4;
+  --blue-500: #3f7fd6;
+  --yellow-500: #ffd24a;
+  --bg: #f6f9ff;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica,
+    Arial;
+  background: var(--bg);
+  color: #0f1724;
+}
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.app-main {
+  flex: 1;
+  max-width: 1100px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+button:focus,
+input:focus,
+select:focus {
+  outline: 3px solid var(--yellow-500);
+  outline-offset: 2px;
+}
